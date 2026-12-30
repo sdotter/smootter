@@ -13,7 +13,7 @@ This installer is unsigned. Windows may show an unknown publisher. The [release 
 
 `Smootter-Setup-1.0.0-rc1-Unsigned-x64.exe`
 
-`91933D173D8983E39B2328D3677BF2737D52E08F2D93D48CB5ABEEB866C8DF1A`
+`D802073F7E725950108402FB3690FA7CEAA2657291DFF5923E8CFC71485A7889`
 
 </details>
 
